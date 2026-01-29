@@ -142,20 +142,6 @@ Specific products and regions disproportionately impact revenue loss
 
 Operational improvements can significantly reduce leakage
 
-Repository Structure
-Revenue-Leakage-Analytics
-│
-├── python
-│   └── data_cleaning.py
-│
-├── sql
-│   └── revenue_leakage_queries.sql
-│
-├── powerbi
-│   └── dashboard.png
-│
-└── README.md
-
  Outcome
 
 This project demonstrates an end-to-end analytics workflow, combining data engineering, SQL analysis, and business-focused visualization to support data-driven decision making.
